@@ -1,29 +1,17 @@
-Project Title
+# Memory Game
 
-Memory Game
+A browser-based memory matching card game, built with HTML, CSS, and JavaScript.
 
+## Tech Stack
 
-Dhairya_Branch: main
+- HTML5
+- CSS3
+- JavaScript
 
-assets contains js,css and script file (Relative file || Not CDN)
+## Live Demo
 
+[memory-game-lac-nu.vercel.app](https://memory-game-lac-nu.vercel.app)
 
-Dependencies
+## Author
 
-    Describe any prerequisites, libraries, OS version, etc., needed before installing program.
-    ex. Windows 10
-
-Installing :Fork this project or download it
-
-    
-    https://github.com/ST0RM-Z/memory_1
-
-Executing program
-  
-    Use Live Server
-
-
-
-Dhairya_Branch: main
-
-assets contains js,css and script file (Relative file || Not CDN)
+Dhairya Arya
